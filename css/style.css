@@ -282,3 +282,63 @@ section:nth-of-type(even) {
   font-size: 0.9rem;
   color: var(--muted);
 }
+
+/* ===== 5-bosqich: Ko'nikmalar ===== */
+.section-subtitle {
+  color: var(--muted);
+  margin-bottom: 40px;
+}
+
+.skills-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 24px;
+}
+
+.skill-card {
+  padding: 24px;
+  background: var(--surface);
+  border-radius: var(--radius);
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.skill-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 10px 24px rgba(0, 0, 0, 0.08);
+}
+
+.skill-head {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 16px;
+}
+
+.skill-icon {
+  font-size: 1.6rem;
+}
+
+.skill-head h3 {
+  flex: 1;
+  font-size: 1.1rem;
+}
+
+.skill-percent {
+  font-weight: 700;
+  color: var(--primary);
+}
+
+.skill-bar {
+  height: 10px;
+  background: #e5e7eb;
+  border-radius: 5px;
+  overflow: hidden;
+}
+
+.skill-fill {
+  height: 100%;
+  width: 0;
+  border-radius: 5px;
+  background: linear-gradient(90deg, var(--primary), #60a5fa);
+  transition: width 1.2s ease-out;
+}

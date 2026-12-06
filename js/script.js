@@ -18,4 +18,21 @@ document.addEventListener("DOMContentLoaded", () => {
 
   window.addEventListener("scroll", setActive);
   setActive();
+
+  // 5-bosqich: ko'nikmalar bo'limi ekranga chiqqanda chiziqlarni to'ldirish
+  const skillFills = document.querySelectorAll(".skill-fill");
+
+  const skillObserver = new IntersectionObserver(
+    (entries, observer) => {
+      entries.forEach((entry) => {
+        if (entry.isIntersecting) {
+          entry.target.style.width = entry.target.dataset.level + "%";
+          observer.unobserve(entry.target);
+        }
+      });
+    },
+    { threshold: 0.5 }
+  );
+
+  skillFills.forEach((fill) => skillObserver.observe(fill));
 });
