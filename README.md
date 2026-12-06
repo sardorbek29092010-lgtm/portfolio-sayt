@@ -20,7 +20,7 @@ Ikki dasturchi navbatma-navbat ishlab chiqqan shaxsiy portfolio sayt (HTML, CSS,
 | # | Dasturchi | Vazifa | Holat |
 |---|-----------|--------|-------|
 | 1 | Ali  | Loyiha tuzilmasi: HTML skelet, CSS va JS fayllar, README | ✅ |
-| 2 | Vali | Header va navigatsiya menyusi | ⏳ |
+| 2 | Vali | Header va navigatsiya menyusi | ✅ |
 | 3 | Ali  | Hero (bosh) bo'limi | ⏳ |
 | 4 | Vali | "Men haqimda" bo'limi | ⏳ |
 | 5 | Ali  | Ko'nikmalar (skills) bo'limi | ⏳ |
