@@ -133,4 +133,54 @@ document.addEventListener("DOMContentLoaded", () => {
 
   // Havola bosilganda menyu yopiladi
   links.forEach((link) => link.addEventListener("click", () => toggleMenu(false)));
+
+  // 10-bosqich: qorong'i / yorug' rejim
+  const themeToggle = document.getElementById("theme-toggle");
+  const root = document.documentElement;
+
+  const applyThemeIcon = () => {
+    const dark = root.getAttribute("data-theme") === "dark";
+    themeToggle.textContent = dark ? "☀️" : "🌙";
+    themeToggle.setAttribute("aria-label", dark ? "Yorug' rejimni yoqish" : "Qorong'i rejimni yoqish");
+  };
+
+  themeToggle.addEventListener("click", () => {
+    const dark = root.getAttribute("data-theme") === "dark";
+    if (dark) {
+      root.removeAttribute("data-theme");
+      localStorage.setItem("theme", "light");
+    } else {
+      root.setAttribute("data-theme", "dark");
+      localStorage.setItem("theme", "dark");
+    }
+    applyThemeIcon();
+  });
+
+  applyThemeIcon();
+
+  // 10-bosqich: scroll qilinganda elementlarni paydo qilish
+  const revealItems = document.querySelectorAll(
+    ".section-title, .section-subtitle, .about-photo, .about-info p, .stat, " +
+      ".skill-card, .filter-buttons, .project-card, .contact-list, .contact-form"
+  );
+
+  const revealObserver = new IntersectionObserver(
+    (entries, observer) => {
+      entries.forEach((entry) => {
+        if (entry.isIntersecting) {
+          const item = entry.target;
+          item.classList.add("visible");
+          observer.unobserve(item);
+          // Animatsiya tugagach klasslarni olib tashlaymiz, hover effektlari ishlashi uchun
+          setTimeout(() => item.classList.remove("reveal", "visible"), 800);
+        }
+      });
+    },
+    { threshold: 0.15 }
+  );
+
+  revealItems.forEach((item) => {
+    item.classList.add("reveal");
+    revealObserver.observe(item);
+  });
 });

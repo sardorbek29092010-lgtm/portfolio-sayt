@@ -28,4 +28,27 @@ Ikki dasturchi navbatma-navbat ishlab chiqqan shaxsiy portfolio sayt (HTML, CSS,
 | 7 | Ali  | Aloqa formasi va validatsiya | ✅ |
 | 8 | Vali | Footer va silliq scroll | ✅ |
 | 9 | Ali  | Moslashuvchan dizayn (mobil menyu) | ✅ |
-| 10 | Vali | Qorong'i rejim, animatsiyalar, yakuniy tekshiruv | ⏳ |
+| 10 | Vali | Qorong'i rejim, animatsiyalar, yakuniy tekshiruv | ✅ |
+
+## Natija
+
+🌐 Sayt: https://sardorbek29092010-lgtm.github.io/portfolio-sayt/
+
+**Imkoniyatlar:**
+- Sticky header, faol bo'limni belgilaydigan menyu
+- Hero, "Men haqimda", ko'nikmalar (animatsiyali progress bar), loyihalar (filtr bilan), aloqa formasi (validatsiya bilan)
+- Telefon va planshetga moslashuvchan dizayn, burger menyu
+- Qorong'i/yorug' rejim (tanlov brauzerda saqlanadi)
+- Scroll qilinganda paydo bo'ladigan animatsiyalar, "yuqoriga qaytish" tugmasi
+
+## Ishga tushirish
+
+Hech narsa o'rnatish shart emas: `index.html` faylini brauzerda oching.
+
+## Tuzilma
+
+```
+index.html      — sahifa
+css/style.css   — barcha stillar
+js/script.js    — interaktivlik
+```

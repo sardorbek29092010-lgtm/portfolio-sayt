@@ -4,7 +4,18 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Portfolio</title>
+  <meta name="description" content="Sardorbek: frontend dasturchi portfoliosi">
   <link rel="stylesheet" href="css/style.css">
+  <script>
+    // Sahifa yuklanishidan oldin saqlangan mavzuni qo'llash (oq "miltillash" bo'lmasligi uchun)
+    (function () {
+      var saved = localStorage.getItem("theme");
+      var prefersDark = window.matchMedia("(prefers-color-scheme: dark)").matches;
+      if (saved === "dark" || (!saved && prefersDark)) {
+        document.documentElement.setAttribute("data-theme", "dark");
+      }
+    })();
+  </script>
 </head>
 <body>
   <!-- 2-bosqich: header -->
@@ -19,6 +30,7 @@
         <li><a href="#contact">Aloqa</a></li>
       </ul>
       <div class="nav-actions">
+        <button class="theme-toggle" id="theme-toggle" aria-label="Qorong'i rejimni yoqish">🌙</button>
         <button class="burger" id="burger" aria-label="Menyuni ochish" aria-expanded="false">
           <span></span><span></span><span></span>
         </button>
@@ -39,9 +51,7 @@
         <div class="hero-buttons">
           <a href="#projects" class="btn btn-primary">Loyihalarni ko'rish</a>
           <a href="#contact" class="btn btn-outline">Bog'lanish</a>
-        </div>
-        <p class="hero-status">Sayt qurilmoqda: 10 bosqichdan 9 tasi tayyor.</p>
-      </div>
+        </div>      </div>
     </section>
 
     <!-- 4-bosqich: men haqimda -->
