@@ -52,4 +52,55 @@ document.addEventListener("DOMContentLoaded", () => {
       });
     });
   });
+
+  // 7-bosqich: aloqa formasini tekshirish (validatsiya)
+  const form = document.getElementById("contact-form");
+  const successMessage = form.querySelector(".form-success");
+
+  const showError = (input, message) => {
+    const group = input.parentElement;
+    group.classList.toggle("invalid", Boolean(message));
+    group.querySelector(".error").textContent = message;
+  };
+
+  const validate = () => {
+    const name = form.name;
+    const email = form.email;
+    const message = form.message;
+    let valid = true;
+
+    if (name.value.trim().length < 2) {
+      showError(name, "Ism kamida 2 ta harfdan iborat bo'lishi kerak");
+      valid = false;
+    } else {
+      showError(name, "");
+    }
+
+    if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email.value.trim())) {
+      showError(email, "To'g'ri email kiriting");
+      valid = false;
+    } else {
+      showError(email, "");
+    }
+
+    if (message.value.trim().length < 10) {
+      showError(message, "Xabar kamida 10 ta belgidan iborat bo'lishi kerak");
+      valid = false;
+    } else {
+      showError(message, "");
+    }
+
+    return valid;
+  };
+
+  form.addEventListener("submit", (event) => {
+    event.preventDefault();
+    successMessage.hidden = true;
+
+    if (validate()) {
+      // Haqiqiy yuborish uchun bu yerga server yoki xizmat (masalan Formspree) ulanadi
+      successMessage.hidden = false;
+      form.reset();
+    }
+  });
 });

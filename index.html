@@ -35,7 +35,7 @@
           <a href="#projects" class="btn btn-primary">Loyihalarni ko'rish</a>
           <a href="#contact" class="btn btn-outline">Bog'lanish</a>
         </div>
-        <p class="hero-status">Sayt qurilmoqda: 10 bosqichdan 6 tasi tayyor.</p>
+        <p class="hero-status">Sayt qurilmoqda: 10 bosqichdan 7 tasi tayyor.</p>
       </div>
     </section>
 
@@ -221,10 +221,44 @@
     </section>
 
     <!-- 7-bosqich: aloqa -->
-    <section id="contact">
-      <div class="container">
-        <h2>Aloqa</h2>
-        <p class="placeholder">7-bosqichda (Ali) to'ldiriladi</p>
+    <section id="contact" class="contact">
+      <div class="container contact-grid">
+        <div class="contact-info">
+          <h2 class="section-title">Aloqa</h2>
+          <p class="section-subtitle">
+            Loyiha g'oyangiz bormi yoki savolingiz bormi? Xabar qoldiring, albatta javob beraman.
+          </p>
+          <ul class="contact-list">
+            <!-- O'zingizning ma'lumotlaringizni yozing -->
+            <li><span>📧</span> email@example.com</li>
+            <li><span>💬</span> Telegram: @username</li>
+            <li><span>📍</span> O'zbekiston</li>
+            <li>
+              <span>🐙</span>
+              <a href="https://github.com/sardorbek29092010-lgtm" target="_blank" rel="noopener">GitHub profilim</a>
+            </li>
+          </ul>
+        </div>
+
+        <form id="contact-form" class="contact-form" novalidate>
+          <div class="form-group">
+            <label for="name">Ismingiz</label>
+            <input type="text" id="name" name="name" placeholder="Ismingizni kiriting">
+            <small class="error"></small>
+          </div>
+          <div class="form-group">
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email" placeholder="email@misol.uz">
+            <small class="error"></small>
+          </div>
+          <div class="form-group">
+            <label for="message">Xabar</label>
+            <textarea id="message" name="message" rows="5" placeholder="Xabaringizni yozing..."></textarea>
+            <small class="error"></small>
+          </div>
+          <button type="submit" class="btn btn-primary">Yuborish</button>
+          <p class="form-success" hidden>✅ Rahmat! Xabaringiz qabul qilindi.</p>
+        </form>
       </div>
     </section>
   </main>
