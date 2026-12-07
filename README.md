@@ -24,7 +24,7 @@ Ikki dasturchi navbatma-navbat ishlab chiqqan shaxsiy portfolio sayt (HTML, CSS,
 | 3 | Ali  | Hero (bosh) bo'limi | ✅ |
 | 4 | Vali | "Men haqimda" bo'limi | ✅ |
 | 5 | Ali  | Ko'nikmalar (skills) bo'limi | ✅ |
-| 6 | Vali | Loyihalar kartalari | ⏳ |
+| 6 | Vali | Loyihalar kartalari | ✅ |
 | 7 | Ali  | Aloqa formasi va validatsiya | ⏳ |
 | 8 | Vali | Footer va silliq scroll | ⏳ |
 | 9 | Ali  | Moslashuvchan dizayn (mobil menyu) | ⏳ |

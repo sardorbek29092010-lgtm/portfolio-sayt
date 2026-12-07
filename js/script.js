@@ -35,4 +35,21 @@ document.addEventListener("DOMContentLoaded", () => {
   );
 
   skillFills.forEach((fill) => skillObserver.observe(fill));
+
+  // 6-bosqich: loyihalarni turkum bo'yicha filtrlash
+  const filterButtons = document.querySelectorAll(".filter-btn");
+  const projectCards = document.querySelectorAll(".project-card");
+
+  filterButtons.forEach((button) => {
+    button.addEventListener("click", () => {
+      filterButtons.forEach((b) => b.classList.remove("active"));
+      button.classList.add("active");
+
+      const filter = button.dataset.filter;
+      projectCards.forEach((card) => {
+        const show = filter === "all" || card.dataset.category === filter;
+        card.classList.toggle("hidden", !show);
+      });
+    });
+  });
 });

@@ -35,7 +35,7 @@
           <a href="#projects" class="btn btn-primary">Loyihalarni ko'rish</a>
           <a href="#contact" class="btn btn-outline">Bog'lanish</a>
         </div>
-        <p class="hero-status">Sayt qurilmoqda: 10 bosqichdan 5 tasi tayyor.</p>
+        <p class="hero-status">Sayt qurilmoqda: 10 bosqichdan 6 tasi tayyor.</p>
       </div>
     </section>
 
@@ -141,10 +141,82 @@
     </section>
 
     <!-- 6-bosqich: loyihalar -->
-    <section id="projects">
+    <section id="projects" class="projects">
       <div class="container">
-        <h2>Loyihalar</h2>
-        <p class="placeholder">6-bosqichda (Vali) to'ldiriladi</p>
+        <h2 class="section-title">Loyihalar</h2>
+        <p class="section-subtitle">Men ishlagan ba'zi loyihalar</p>
+
+        <div class="filter-buttons">
+          <button class="filter-btn active" data-filter="all">Barchasi</button>
+          <button class="filter-btn" data-filter="web">Veb-sayt</button>
+          <button class="filter-btn" data-filter="app">Ilova</button>
+          <button class="filter-btn" data-filter="game">O'yin</button>
+        </div>
+
+        <div class="projects-grid">
+          <article class="project-card" data-category="web">
+            <div class="project-image" style="--c1:#2563eb; --c2:#60a5fa">🌐</div>
+            <div class="project-body">
+              <h3>Portfolio sayt</h3>
+              <p>Ikki dasturchi navbatma-navbat yaratgan shaxsiy portfolio sayt.</p>
+              <div class="project-tags"><span>HTML</span><span>CSS</span><span>JS</span></div>
+              <div class="project-links">
+                <a href="https://sardorbek29092010-lgtm.github.io/portfolio-sayt/" target="_blank" rel="noopener">Ko'rish →</a>
+                <a href="https://github.com/sardorbek29092010-lgtm/portfolio-sayt" target="_blank" rel="noopener">Kod →</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card" data-category="app">
+            <div class="project-image" style="--c1:#059669; --c2:#34d399">✅</div>
+            <div class="project-body">
+              <h3>Vazifalar ro'yxati</h3>
+              <p>Vazifa qo'shish, belgilash va o'chirish imkoniyati bor To-Do ilova.</p>
+              <div class="project-tags"><span>JS</span><span>localStorage</span></div>
+              <div class="project-links"><a href="#">Ko'rish →</a><a href="#">Kod →</a></div>
+            </div>
+          </article>
+
+          <article class="project-card" data-category="app">
+            <div class="project-image" style="--c1:#d97706; --c2:#fbbf24">🌤️</div>
+            <div class="project-body">
+              <h3>Ob-havo ilovasi</h3>
+              <p>Shahar nomini kiritib, joriy ob-havoni ko'rsatadigan ilova.</p>
+              <div class="project-tags"><span>JS</span><span>API</span></div>
+              <div class="project-links"><a href="#">Ko'rish →</a><a href="#">Kod →</a></div>
+            </div>
+          </article>
+
+          <article class="project-card" data-category="game">
+            <div class="project-image" style="--c1:#7c3aed; --c2:#a78bfa">🧠</div>
+            <div class="project-body">
+              <h3>Viktorina o'yini</h3>
+              <p>Savollar, taymer va ball hisoblaydigan bilim sinash o'yini.</p>
+              <div class="project-tags"><span>HTML</span><span>CSS</span><span>JS</span></div>
+              <div class="project-links"><a href="#">Ko'rish →</a><a href="#">Kod →</a></div>
+            </div>
+          </article>
+
+          <article class="project-card" data-category="web">
+            <div class="project-image" style="--c1:#dc2626; --c2:#f87171">🍕</div>
+            <div class="project-body">
+              <h3>Restoran sayti</h3>
+              <p>Menyu, narxlar va buyurtma formasi bor landing sahifa.</p>
+              <div class="project-tags"><span>HTML</span><span>CSS</span></div>
+              <div class="project-links"><a href="#">Ko'rish →</a><a href="#">Kod →</a></div>
+            </div>
+          </article>
+
+          <article class="project-card" data-category="game">
+            <div class="project-image" style="--c1:#0891b2; --c2:#22d3ee">🎮</div>
+            <div class="project-body">
+              <h3>Xotira o'yini</h3>
+              <p>Juft kartalarni topish orqali xotirani mashq qildiradigan o'yin.</p>
+              <div class="project-tags"><span>JS</span><span>CSS</span></div>
+              <div class="project-links"><a href="#">Ko'rish →</a><a href="#">Kod →</a></div>
+            </div>
+          </article>
+        </div>
       </div>
     </section>
 
