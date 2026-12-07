@@ -27,5 +27,5 @@ Ikki dasturchi navbatma-navbat ishlab chiqqan shaxsiy portfolio sayt (HTML, CSS,
 | 6 | Vali | Loyihalar kartalari | ✅ |
 | 7 | Ali  | Aloqa formasi va validatsiya | ✅ |
 | 8 | Vali | Footer va silliq scroll | ✅ |
-| 9 | Ali  | Moslashuvchan dizayn (mobil menyu) | ⏳ |
+| 9 | Ali  | Moslashuvchan dizayn (mobil menyu) | ✅ |
 | 10 | Vali | Qorong'i rejim, animatsiyalar, yakuniy tekshiruv | ⏳ |

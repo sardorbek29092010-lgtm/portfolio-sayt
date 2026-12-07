@@ -116,4 +116,21 @@ document.addEventListener("DOMContentLoaded", () => {
   backToTop.addEventListener("click", () => {
     window.scrollTo({ top: 0, behavior: "smooth" });
   });
+
+  // 9-bosqich: telefonda burger menyuni ochish/yopish
+  const burger = document.getElementById("burger");
+  const navLinks = document.querySelector(".nav-links");
+
+  const toggleMenu = (open) => {
+    navLinks.classList.toggle("open", open);
+    burger.classList.toggle("open", open);
+    burger.setAttribute("aria-expanded", String(open));
+  };
+
+  burger.addEventListener("click", () => {
+    toggleMenu(!navLinks.classList.contains("open"));
+  });
+
+  // Havola bosilganda menyu yopiladi
+  links.forEach((link) => link.addEventListener("click", () => toggleMenu(false)));
 });
