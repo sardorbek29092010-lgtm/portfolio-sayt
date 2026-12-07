@@ -103,4 +103,17 @@ document.addEventListener("DOMContentLoaded", () => {
       form.reset();
     }
   });
+
+  // 8-bosqich: footerdagi yil va "yuqoriga qaytish" tugmasi
+  document.getElementById("year").textContent = new Date().getFullYear();
+
+  const backToTop = document.getElementById("back-to-top");
+
+  window.addEventListener("scroll", () => {
+    backToTop.classList.toggle("show", window.scrollY > 500);
+  });
+
+  backToTop.addEventListener("click", () => {
+    window.scrollTo({ top: 0, behavior: "smooth" });
+  });
 });
